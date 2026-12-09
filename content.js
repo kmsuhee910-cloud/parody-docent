@@ -4,28 +4,9 @@
 window.EXHIBITION = {
   titleLines: ['개념미술 작품 패러디', ': OO으로서의 언어'],
   tracks: [
-    {
-      title: '전시 인사말',
-      image: 'assets/poster.jpg',
-      audio: 'assets/track_01.m4a'
-    },
-    {
-      title: '<같은 행동, 다른 의미>',
-      image: 'assets/work-02.png',
-      frameless: true,
-      audio: 'assets/track_02.m4a'
-    },
-    {
-      title: '<나는 아직 여기있다.>',
-      image: 'assets/work-03.png',
-      frameless: true,
-      audio: 'assets/track_03.m4a'
-    },
-    {
-      title: '<하나이면서 셋인 동아리방>',
-      image: 'assets/work_04.jpg',
-      frameless: true,
-      audio: 'assets/track_04.m4a'
-    }
+    { title: '전시 인사말', image: 'assets/poster.jpg', audio: 'assets/track_01.m4a' },
+    { title: '<같은 행동, 다른 의미>', image: 'assets/work-02.png', frameless: true, audio: 'assets/track_02.m4a' },
+    { title: '<나는 아직 여기있다.>', image: 'assets/work-03.png', frameless: true, audio: 'assets/track_03.m4a' },
+    { title: '<하나이면서 셋인 동아리방>', image: 'assets/work_04.jpg', frameless: true, audio: 'assets/track_04.m4a' }
   ]
 };
