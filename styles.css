@@ -15,6 +15,17 @@ h1 { margin: 0; font-size: clamp(22px, 6.15vw, 32px); line-height: 1.3; letter-s
 h1 span { display: block; }
 .exhibition-action { display: flex; justify-content: flex-end; margin: 22px 0 32px; }
 .pill { border: 0; border-radius: 999px; background: #111; color: #ccc; font-size: 14px; padding: 10px 16px; box-shadow: 0 2px 7px #0003; }
+.exhibition-link { display: inline-block; text-decoration: none; color: #fff; }
+.exhibition-page .breadcrumb { flex-wrap: wrap; gap: 6px 8px; }
+.exhibition-page .breadcrumb a { color: inherit; text-underline-offset: 3px; }
+.exhibition-heading { display: grid; grid-template-columns: minmax(0, 1fr) 82px; align-items: start; gap: 12px; margin-bottom: 30px; }
+.exhibition-heading h1 { font-size: clamp(20px, 5vw, 28px); letter-spacing: -.8px; }
+.exhibition-artists { margin: 4px 0 0; font-size: 13px; line-height: 1.7; text-align: right; word-break: keep-all; }
+.exhibition-page .exhibition-poster { width: 85%; }
+.exhibition-introduction { margin-top: 32px; }
+.exhibition-introduction h2 { margin: 0 0 18px; font-size: 20px; font-weight: 700; }
+.exhibition-introduction p { margin: 0 0 22px; font-size: 16px; line-height: 1.85; word-break: keep-all; overflow-wrap: anywhere; }
+.exhibition-return { margin: 28px 0 20px; }
 .artwork { width: 70%; max-width: 294px; aspect-ratio: 2480 / 3508; margin: 0 auto 28px; background: #f1f1f1; display: grid; place-items: center; position: relative; }
 .artwork.frameless { width: 85%; max-width: none; aspect-ratio: 2024 / 1296; background: transparent; }
 .artwork img { width: 100%; height: 100%; object-fit: contain; position: absolute; }
